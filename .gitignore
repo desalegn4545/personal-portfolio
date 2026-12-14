@@ -1,0 +1,18 @@
+
+# Private database credentials
+config/database.php
+.env
+.env.*
+
+# Private database backup
+database/*.sql
+
+# Temporary files
+*.log
+
+# Dependencies
+/vendor/
+
+# Operating system files
+.DS_Store
+Thumbs.db
