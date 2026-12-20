@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desalegn Milisha Dirka | IT & Networking Portfolio</title>
+    <style>
+:root{--bg:#0b1220;--bg2:#111a2e;--card:#16223b;--text:#e6ecf5;--muted:#9fb0c8;--main:#38bdf8;--main-d:#0ea5e9}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+header{position:fixed;top:0;left:0;width:100%;z-index:100;background:rgba(11,18,32,.95);border-bottom:1px solid #1e2c48}
+.navbar{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 5%}
+.logo{font-size:1.3rem;font-weight:700;color:var(--main)}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--muted);transition:.2s}
+.nav-links a:hover{color:var(--main)}
+.hamburger{display:none;font-size:1.5rem;cursor:pointer;color:var(--main)}
+.hero{min-height:100vh;display:flex;align-items:center;padding:110px 5% 60px;background:linear-gradient(135deg,var(--bg),var(--bg2))}
+.hero-container{max-width:1100px;margin:auto;display:flex;align-items:center;gap:50px;flex-wrap:wrap;justify-content:center}
+.hero-image img{width:280px;height:280px;object-fit:cover;border-radius:50%;border:5px solid var(--main);box-shadow:0 0 30px rgba(56,189,248,.35)}
+.hero-content{flex:1;min-width:280px}
+.hero-content h1{font-size:2.6rem;line-height:1.2;margin-bottom:10px}
+.subtitle{color:var(--main);font-size:1.15rem;margin-bottom:8px}
+.institution{color:var(--muted);margin-bottom:26px}
+.hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 28px;background:var(--main);color:#04121f;font-weight:600;border:2px solid var(--main);border-radius:8px;cursor:pointer;font-size:1rem;transition:.2s}
+.btn:hover{background:var(--main-d);border-color:var(--main-d)}
+.btn-outline{background:transparent;color:var(--main)}
+.btn-outline:hover{background:var(--main);color:#04121f}
+.section{padding:90px 5%}
+.bg-light{background:var(--bg2)}
+.container{max-width:1100px;margin:auto}
+.section h2{font-size:2rem;color:var(--main);margin-bottom:20px;text-align:center}
+.section h3{margin-bottom:10px}
+.section>.container>p{color:var(--muted);margin-bottom:24px;text-align:center}
+.info-grid,.skills-container,.project-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:20px}
+.info-card,.step-box,.skill-category{background:var(--card);padding:26px;border-radius:12px;border:1px solid #223457}
+.info-card{text-align:center}
+.info-card i{font-size:2rem;color:var(--main);margin-bottom:10px}
+.info-card p,.step-box p{color:var(--muted)}
+.step-box h4{color:var(--main);margin-bottom:8px}
+.features-list{display:grid;gap:14px;margin-top:20px}
+.feature-item{background:var(--card);padding:16px 20px;border-radius:10px;border-left:4px solid var(--main)}
+.feature-item i{color:var(--main);margin-right:6px}
+.skill-category h3{color:var(--main);margin-bottom:14px}
+.skill-category ul{list-style:none}
+.skill-category li{padding:8px 0;color:var(--muted);border-bottom:1px solid #223457}
+.skill-category li i{color:var(--main);width:24px}
+code{background:#0b1220;color:#7dd3fc;padding:2px 6px;border-radius:4px;font-size:.9em}
+.contact-form{max-width:600px;margin:30px auto 0}
+.form-group{margin-bottom:16px}
+.contact-form input,.contact-form textarea{width:100%;padding:14px;background:var(--card);color:var(--text);border:1px solid #2a3f68;border-radius:8px;font-size:1rem;font-family:inherit}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--main)}
+footer{text-align:center;padding:24px 5%;background:#070d18;color:var(--muted);font-size:.9rem}
+@media(max-width:800px){
+.hamburger{display:block}
+.nav-links{display:none;position:absolute;top:100%;left:0;width:100%;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid #1e2c48}
+.nav-links.open{display:flex}
+.nav-links li a{display:block;padding:14px 5%}
+.hero-content{text-align:center}.hero-buttons{justify-content:center}
+.hero-content h1{font-size:2rem}.hero-image img{width:220px;height:220px}
+}
+
+</style>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Desalegn Milisha</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#company">Ethio Telecom</a></li>
+                <li><a href="#project">Internship Project</a></li>
+                <li><a href="#skills">Skills & Tools</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Profile Image -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-image">
+                <img src="image/desu.jpg" alt="Desalegn Milisha Dirka Profile Photo" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 fill=%22%2316223b%22/%3E%3Ctext x=%2250%22 y=%2262%22 font-size=%2238%22 text-anchor=%22middle%22 fill=%22%2338bdf8%22 font-family=%22Arial%22%3EDM%3C/text%3E%3C/svg%3E'">
+            </div>
+            <div class="hero-content">
+                <h1>Desalegn Milisha Dirka</h1>
+                <p class="subtitle">Information Technology Student | Networking & Cybersecurity Enthusiast</p>
+                <p class="institution">Arba Minch University (AMU) | Arba Minch Institute of Technology (AMiT)</p>
+                <div class="hero-buttons">
+                    <a href="#project" class="btn">View Internship Report</a>
+                    <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>Declaration & Overview</h2>
+            <p>I am an Information Technology student at Arba Minch University, Faculty of Software Engineering, Department of IT. This portfolio presents my professional internship experience and project carried out at <strong>Ethio Telecom</strong> in Mizan Teperi.</p>
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-building"></i>
+                    <h3>Organization</h3>
+                    <p>Ethio Telecom (Mizan Teperi Branch)</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Duration</h3>
+                    <p>01/11/2018 – 05/01/2019</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Supervision</h3>
+                    <p>Mentor: Walde Shifhraw | Supervisor: Mr. Abdisa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethio Telecom Background Section -->
+    <section id="company" class="section bg-light">
+        <div class="container">
+            <h2>Host Organization: Ethio Telecom</h2>
+            <p>Ethio Telecom is Ethiopia's major telecommunications service provider, serving over 83 million subscribers. During my internship in the IT and Networking section, I experienced how enterprise networks support high-availability telecom services.</p>
+            <div class="features-list">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> <strong>Vision:</strong> Leading Catalyst for a Thriving, Digitally Empowered Ethiopia.</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> <strong>Core Values:</strong> Human-centric, Integrity, Excellence, Social Responsibility, Togetherness.</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> <strong>Core Infrastructure:</strong> Access networks, Transport backhaul, Core routing, and Enterprise IT support.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Project Section -->
+    <section id="project" class="section">
+        <div class="container">
+            <h2>Internship Project</h2>
+            <h3>“Networking Installation, Configuration, Maintenance and Troubleshooting at Ethio Telecom”</h3>
+            <p>The project addresses the gap between classroom networking theory and practical office operations by focusing on secure, structured LAN deployment, VLAN segmentation, and step-by-step troubleshooting.</p>
+
+            <div class="project-steps">
+                <div class="step-box">
+                    <h4>1. Design & IP Addressing Plan</h4>
+                    <p>Divided private network <code>192.168.10.0/24</code> into four <code>/26</code> subnets using VLSM/subnetting for Administration, Technical/IT, Customer Service, and Management VLANs.</p>
+                </div>
+                <div class="step-box">
+                    <h4>2. Device Configuration</h4>
+                    <p>Configured Cisco switches and routers via CLI, creating access ports, 802.1Q trunk links, Inter-VLAN routing (Router-on-a-Stick), and DHCP pools.</p>
+                </div>
+                <div class="step-box">
+                    <h4>3. Systematic Troubleshooting</h4>
+                    <p>Implemented a 6-step troubleshooting methodology following a bottom-up approach (OSI layers 1 through 7) to quickly isolate cable faults, mismatched masks, or gateway errors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Tools Section -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2>Networking Tools & Skills Gained</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Hardware Tools</h3>
+                    <ul>
+                        <li><i class="fas fa-tools"></i> Crimper & RJ-45 Connectors</li>
+                        <li><i class="fas fa-network-wired"></i> Cable Tester & UTP Cable (Cat5e/Cat6)</li>
+                        <li><i class="fas fa-screwdriver-wrench"></i> Punch-down Tool, Trunks & Drillers</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Software & CLI Commands</h3>
+                    <ul>
+                        <li><i class="fas fa-laptop-code"></i> Cisco Packet Tracer (Simulation)</li>
+                        <li><i class="fas fa-terminal"></i> <code>ping</code>, <code>tracert</code>, <code>ipconfig /all</code></li>
+                        <li><i class="fas fa-terminal"></i> Cisco IOS Commands: <code>show vlan brief</code>, <code>show ip route</code></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Professional Competencies</h3>
+                    <ul>
+                        <li><i class="fas fa-users"></i> Teamwork & Technical Communication</li>
+                        <li><i class="fas fa-shield-alt"></i> Security Awareness (SSH, Strong Passwords)</li>
+                        <li><i class="fas fa-clipboard-list"></i> Incident Documentation & Reporting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Interested in collaborating or discussing networking topics? Send me a message below.</p>
+
+            <form action="https://formspree.io/f/mwlbrpng" method="POST" class="contact-form">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Desalegn Milisha Dirka. All rights reserved. | Arba Minch University</p>
+    </footer>
+
+    <script>
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("navLinks");
+if (hamburger && navLinks) {
+  hamburger.addEventListener("click", () => navLinks.classList.toggle("open"));
+  navLinks.querySelectorAll("a").forEach(a =>
+    a.addEventListener("click", () => navLinks.classList.remove("open")));
+}
+
+</script>
+</body>
+</html>
